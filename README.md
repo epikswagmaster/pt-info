@@ -17,6 +17,5 @@
 
 and one is my comfort band (keyword, my.) pls don't interact if you want to make this a competition, or claim to be their "#1 fan" etc. I'll probably just assume youre larping.
 
-- ALWAYS feel free to sit with me or talk to me if you're in the same fandom or like the same things!
-- but PLEASE do not take inspo from my skins, and then ominously sit somewhere near me.
+- ALWAYS feel free to sit with me or talk to me if you're in the same fandom or like the same things! but PLEASE do not take inspo from my skins and then ominously sit somewhere near me.
 (or don't just sit somewhere near me hoping I talk to you. I'm not a magnet.)
