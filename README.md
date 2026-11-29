@@ -6,7 +6,7 @@
 
   - very shy person, I rarely speak unless a topic interests me enough
 
-- if you copy my skins you will be blacklisted + permanently hidden! (I've had ponytown take action on accounts for impersonation, fair warning.) ask for tips on making skins instead! I can show you how to do my general style.
+- if you copy my skins you will be blacklisted + permanently hidden. ask for tips on making skins instead!
     
 <p align="Center"> interests
 
