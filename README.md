@@ -6,7 +6,7 @@
 
   - very shy person, I rarely speak unless a topic interests me enough
 
-- if you copy my skins you will be blacklisted + permanently hidden! (I've had ponytown take action on accounts for impersonation aswell, so maybe copy someone else to avoid a ban. if im angry enough i WILL report you lmao.)
+- if you copy my skins you will be blacklisted + permanently hidden! (I've had ponytown take action on accounts for impersonation, so maybe copy someone else to avoid a ban. if im angry enough i WILL report you lmao.)
     
 <p align="Center"> interests
 
