@@ -18,5 +18,5 @@
 and one is my comfort band and i dont usually interact with "#1 fans" ect because i dont believe that to be true, however i dont care if you want to claim kmfdm or any other band/fandoms listed whatsoever!
 
 - ALWAYS feel free to sit with me or talk to me if you're in the same fandom or like the same things!
-- but PLEASE do not take inspo from my skins, and then ominously sit somewhere near me. it just seems like you copied me that way.
-- (or don't just ominously sit somewhere near me hoping I talk to you. I'm not a magnet.)
+- but PLEASE do not take inspo from my skins, and then ominously sit somewhere near me.
+(or don't just sit somewhere near me hoping I talk to you. I'm not a magnet.)
