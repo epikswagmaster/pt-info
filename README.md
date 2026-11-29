@@ -6,7 +6,7 @@
 
   - very shy person, I rarely speak unless a topic interests me enough
 
-- if you copy my skins you will be blacklisted + permanently hidden! (PT will also take action for impersonation if the skin you copied is a character/sona of mine)
+- if you copy my skins you will be blacklisted + permanently hidden! (I've had ponytown take action on accounts for impersonation aswell, so maybe copy someone else to avoid a ban)
     
 <p align="Center"> interests
 
