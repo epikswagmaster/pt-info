@@ -6,7 +6,7 @@
 
   - very shy person, I rarely speak unless a topic interests me enough
 
-- if you copy my skins you will be blacklisted + permanently hidden! (I can also report for impersonation if you happen to steal a character/sona of mine)
+- if you copy my skins you will be blacklisted + permanently hidden! (I can also report for impersonation if the skin you copied is a character/sona of mine)
     
 <p align="Center"> interests
 
