@@ -15,7 +15,7 @@
 - music list:
  -  and one | kmfdm | tame impala | mystery skulls | she wants revenge | carseat headrest | linkin park | limp bizkit | stone temple pilots | chevelle | Alice in chains | guns n roses | megadeth/metallica | miss construction | caustic | nirvana | pixies | massive attack | portishead | jeff buckley | radiohead | nickelback | seether | ghost ||| (I'm not coding all those damn blinkies here)
 
-and one is my comfort band (keyword, my.) pls don't interact if you want to make this a competition, or claim to be the "#1 fan" etc.
+and one is my comfort band (keyword, my.) pls don't interact if you want to make this a competition, or claim to be their "#1 fan" etc.
 
 - ALWAYS feel free to sit with me or talk to me if you're in the same fandom or like the same things!
 - but PLEASE do not take inspo from my skins, and then ominously sit somewhere near me.
