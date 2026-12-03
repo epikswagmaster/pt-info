@@ -14,3 +14,8 @@
 
 - music list:
  -  and one | kmfdm | tame impala | mystery skulls | she wants revenge | carseat headrest | linkin park | limp bizkit | stone temple pilots | chevelle | Alice in chains | guns n roses | megadeth/metallica | miss construction | caustic | nirvana | pixies | massive attack | portishead | jeff buckley | radiohead | nickelback | seether | ghost ||| (I'm not coding all those damn blinkies here)
+
+POSSIBLE DNI?
+- decorating your profile with mental illnesses or undiagnosed disorders (this includes "*insert mental illness core*" etc) because this is romanticization.
+- dry/rude responses when somebody joins your **public** conversation, or wants to chat with you in general.
+- stating on your profile that you will be rude, instead of simply hiding/blocking the people you don't like. you have full control over the way you treat and interact with others. if you were "too mentally ill" to have control, you likely wouldn't even be on the Internet or ponytown.
