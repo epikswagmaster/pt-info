@@ -20,4 +20,4 @@ POSSIBLE DNI?
 
 - decorating your profile with mental illnesses or undiagnosed disorders (this includes "*insert mental illness core*" etc) because this is romanticization. (if you want to have a disorder so bad, congrats, you have one; an attention seeking / lying disorder. are you going to proudly display this one on your profile?)
 - dry/rude responses when somebody joins your **public** conversation, or wants to chat with you in general.
-- stating on your profile that you will be rude, instead of simply hiding/blocking the people you don't like. you have full control over the way you treat and interact with others. if you had no ounce of control, you would quite literally be in special needs classes as that is a higher level of disabled.
+- stating on your profile that you will be rude, instead of simply hiding/blocking the people you don't like. you have full control over the way you treat and interact with others. if you have NO ounce of control, youre telling me you are special needs / a much higher level of disabled.
