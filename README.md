@@ -16,6 +16,8 @@
  -  and one | kmfdm | tame impala | mystery skulls | she wants revenge | carseat headrest | linkin park | limp bizkit | stone temple pilots | chevelle | Alice in chains | guns n roses | megadeth/metallica | miss construction | caustic | nirvana | pixies | massive attack | portishead | jeff buckley | radiohead | nickelback | seether | ghost ||| (I'm not coding all those damn blinkies here)
 
 POSSIBLE DNI?
+(fair warning, my dni is realistic, straight to the point and might seem rude.)
+
 - decorating your profile with mental illnesses or undiagnosed disorders (this includes "*insert mental illness core*" etc) because this is romanticization. (if you want to have a disorder so bad, congrats, you have one; an attention seeking / lying disorder. are you going to proudly display this one on your profile?)
 - dry/rude responses when somebody joins your **public** conversation, or wants to chat with you in general.
 - stating on your profile that you will be rude, instead of simply hiding/blocking the people you don't like. you have full control over the way you treat and interact with others. if not then you likely wouldn't even have the control to be on ponytown.
