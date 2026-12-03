@@ -18,4 +18,4 @@
 POSSIBLE DNI?
 - decorating your profile with mental illnesses or undiagnosed disorders (this includes "*insert mental illness core*" etc) because this is romanticization.
 - dry/rude responses when somebody joins your **public** conversation, or wants to chat with you in general.
-- stating on your profile that you will be rude, instead of simply hiding/blocking the people you don't like. you have full control over the way you treat and interact with others. if you were "too mentally ill" to have control, you likely wouldn't even be on the Internet or ponytown.
+- stating on your profile that you will be rude, instead of simply hiding/blocking the people you don't like. you have full control over the way you treat and interact with others. people who are actually mentally ill and cannot control how they treat others, do not spend hours on interactive social games on the Internet.
