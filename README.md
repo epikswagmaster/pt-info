@@ -16,7 +16,6 @@
  -  and one | kmfdm | tame impala | mystery skulls | she wants revenge | carseat headrest | linkin park | limp bizkit | stone temple pilots | chevelle | Alice in chains | guns n roses | megadeth/metallica | miss construction | caustic | nirvana | pixies | massive attack | portishead | jeff buckley | radiohead | nickelback | seether | ghost ||| (I'm not coding all those damn blinkies here)
 
 POSSIBLE DNI?
-(might seem rude to people who have never had to deal with the following type of people before:)
 
 - decorating your profile with mental illnesses or undiagnosed disorders (this includes "*insert mental illness core*" etc) because this is romanticization.
 - mentioning suicide at ALL. mentioning self harm unsolicited, or without my okay.
