@@ -18,4 +18,4 @@
 POSSIBLE DNI?
 - decorating your profile with mental illnesses or undiagnosed disorders (this includes "*insert mental illness core*" etc) because this is romanticization. (if you want to have a disorder so bad, congrats, you have one; an attention seeking / lying disorder. are you going to proudly display this one on your profile?)
 - dry/rude responses when somebody joins your **public** conversation, or wants to chat with you in general.
-- stating on your profile that you will be rude, instead of simply hiding/blocking the people you don't like. you have full control over the way you treat and interact with others.
+- stating on your profile that you will be rude, instead of simply hiding/blocking the people you don't like. you have full control over the way you treat and interact with others. if not then you likely wouldn't even have the control to be on ponytown.
