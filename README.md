@@ -21,4 +21,4 @@ POSSIBLE DNI?
 - mentioning suicide at ALL. mentioning self harm unsolicited, or without my okay
 - dry/rude responses when somebody joins your **public** conversation, wants to chat with you in general, or gently corrects you on something.
 - hiding/blocking people who simply don't agree with you. (it tells me you cannot handle any real friendship)
-^this does NOT include political views, as some people's views go against other's autonomy and rights which isn't ok.
+^this does NOT include political matters, factual statements, or basic human morale.
