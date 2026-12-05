@@ -19,5 +19,4 @@ POSSIBLE DNI?
 
 - decorating your profile with mental illnesses or undiagnosed disorders (this includes "*insert mental illness core*" etc) because this is romanticization
 - mentioning suicide at ALL. mentioning self harm unsolicited, or without my okay
-- dry/rude responses when somebody joins your **public** conversation, or wants to chat with you in general
-- stating on your profile that you will be rude, instead of simply hiding/blocking the people you don't like. you have full control over the way you treat and interact with others and you're choosing the hard way out of the interaction?
+- dry/rude responses when somebody joins your **public** conversation, wants to chat with you in general, or gently corrects you on something.
