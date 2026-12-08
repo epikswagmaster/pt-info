@@ -14,12 +14,3 @@
 
 - music list:
  -  and one | kmfdm | tame impala | mystery skulls | she wants revenge | carseat headrest | linkin park | limp bizkit | stone temple pilots | chevelle | Alice in chains | guns n roses | megadeth/metallica | miss construction | caustic | nirvana | pixies | massive attack | portishead | jeff buckley | radiohead | nickelback | seether | ghost ||| (I'm not coding all those damn blinkies here)
-
-POSSIBLE DNI?
-
-- decorating your profile with mental illnesses or undiagnosed disorders because this is romanticization
-- mentioning suicide at ALL. mentioning self harm unsolicited, or without my okay
-- dry/rude responses when somebody joins your **public** conversation, wants to chat with you in general, or gently corrects you on something
-- hiding/blocking people who simply don't agree with you
-  
-^this does NOT include political matters, factual statements, or basic human morale
