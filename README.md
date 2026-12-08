@@ -17,8 +17,9 @@
 
 POSSIBLE DNI?
 
-- decorating your profile with mental illnesses or undiagnosed disorders (this includes "*insert mental illness core*" etc) because this is romanticization
+- decorating your profile with mental illnesses or undiagnosed disorders because this is romanticization
 - mentioning suicide at ALL. mentioning self harm unsolicited, or without my okay
-- dry/rude responses when somebody joins your **public** conversation, wants to chat with you in general, or gently corrects you on something.
-- hiding/blocking people who simply don't agree with you. (it tells me you cannot handle any real friendship)
-^this does NOT include political matters, factual statements, or basic human morale.
+- dry/rude responses when somebody joins your **public** conversation, wants to chat with you in general, or gently corrects you on something
+- hiding/blocking people who simply don't agree with you
+  
+^this does NOT include political matters, factual statements, or basic human morale
