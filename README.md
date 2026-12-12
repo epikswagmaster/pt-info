@@ -6,7 +6,9 @@
 
   - very shy person, I rarely speak unless a topic interests me enough
 
-- if you copy my skins you will be blacklisted + permanently hidden. I don't mind inspo as long as you aren't colorpicking from my ponies/taking super heavy inspo or my ideas
+- dont copy skins
+
+- i wont be friends w people under 16
     
 <p align="Center"> interests
 
