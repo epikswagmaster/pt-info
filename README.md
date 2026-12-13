@@ -10,7 +10,7 @@
 
 - i wont be friends w people under 16
 
-- i don't really care about fandom areas, i can sit where I want
+- i don't really care which fandom area is where, i can sit where I want
     
 <p align="Center"> interests
 
