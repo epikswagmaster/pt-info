@@ -4,7 +4,7 @@
 
 - feel free to sit with me or c+h any time
 
-  - very shy person, I rarely speak unless a topic interests me enough
+- very shy person, I rarely speak unless a topic interests me enough
 
 - dont copy skins
 
