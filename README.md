@@ -2,13 +2,15 @@
 
 - usually offtab, whisper to interact (w2i)
 
-- feel free to sit with me or c+h any time, I enjoy the company
+- feel free to sit with me or c+h any time
 
   - very shy person, I rarely speak unless a topic interests me enough
 
 - dont copy skins
 
 - i wont be friends w people under 16
+
+- i don't really care about fandom areas, i can sit where I want
     
 <p align="Center"> interests
 
