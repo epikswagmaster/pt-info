@@ -20,7 +20,7 @@ My GitHub is for the game/website called Pony.Town. If you came from discord, go
     
 <p align="Center"> interests
 
-- AVATAR (james cameron) | character design | animation | warrior cats | animal jam | transformice | ghost eyes | creatures of sonaria | ena bbq
+- AVATAR (james cameron) | character design | animation | warrior cats | animal jam | transformice | ghost eyes | creatures of sonaria | ena bbq | pokemon
 
 - music list:
  -  and one | kmfdm | mystery skulls | she wants revenge | carseat headrest | linkin park | limp bizkit | stone temple pilots | chevelle | alice in chains | guns n roses | megadeth/metallica | miss construction | caustic | nirvana | pixies | massive attack | portishead | jeff buckley | radiohead | nickelback | ghost
