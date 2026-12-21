@@ -1,4 +1,4 @@
-My GitHub is for the game/website called ![PonyTown.](Pony.Town) If you came from discord, go back.
+My GitHub is for the game/website called Pony.Town. If you came from discord, go back.
 
 <p align="center"> boundaries
 
