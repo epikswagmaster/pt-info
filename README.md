@@ -12,7 +12,7 @@
 
 - i don't really care which fandom area is where, i can sit where I want
 
-- pls don't try to grab my attention with dog whistles, skins, or things related to me. just talk to me bro. 😭 otherwise more often than not i just assume you're a larper or you don't like me.
+- pls don't try to grab my attention with dog whistles, skins, or things related to me. just talk to me bro. 😭 otherwise more often than not i just assume 1. you're a larper or 2. you don't like me
     
 <p align="Center"> interests
 
