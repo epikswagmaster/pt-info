@@ -1,3 +1,5 @@
+My GitHub is for the game/website called ![PonyTown.](Pony.Town) If you came from discord, go back.
+
 <p align="center"> boundaries
 
 - usually offtab, whisper to interact (w2i)
