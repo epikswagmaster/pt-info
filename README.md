@@ -14,8 +14,6 @@ My GitHub is for the game/website called Pony.Town. If you came from discord, go
 
 - i don't really care which fandom area is where, i sit where I want but mainly docks/bakery
 
-- pls don't try to grab my attention with dog whistles, skins/things related to me. just talk to me bro 😭
-
 - (GitHub) i dont always have a connection to the few people i follow. i just follow people back when i get around to it
     
 <p align="Center"> interests
