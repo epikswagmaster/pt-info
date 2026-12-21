@@ -10,7 +10,7 @@
 
 - i wont be friends w people under 16
 
-- i don't really care which fandom area is where, i can sit where I want
+- i don't really care which fandom area is where, i sit where I want but mainly docks/bakery
 
 - pls don't try to grab my attention with dog whistles, skins, or things related to me. just talk to me bro. 😭 otherwise more often than not i just assume 1. you're a larper or 2. you don't like me
     
