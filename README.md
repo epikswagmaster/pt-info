@@ -19,5 +19,5 @@
 - music list:
  -  and one (comfort band) | kmfdm (second favorite)
 
-| mystery skulls | she wants revenge | carseat headrest | linkin park | limp bizkit | duran duran | stone temple pilots | chevelle | alice in chains | guns n roses | megadeth/metallica | miss construction | caustic | nirvana | pixies | massive attack | portishead | jeff buckley | radiohead | nickelback | ghost | probably a lot more than listed
+orange sector | mystery skulls | she wants revenge | carseat headrest | linkin park | limp bizkit | duran duran | stone temple pilots | chevelle | alice in chains | guns n roses | megadeth/metallica | miss construction | caustic | nirvana | pixies | massive attack | portishead | jeff buckley | radiohead | nickelback | ghost | probably a lot more than listed
 
