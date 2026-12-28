@@ -4,17 +4,13 @@
 
 - usually offtab, whisper to interact (w2i)
 
-- feel free to sit with me or c+h any time
+- feel free to sit with me or c+h anytime
 
 - very shy person, I rarely speak unless a topic interests me enough
 
 - dont copy skins
 
 - i wont be friends w people under 16
-
-- i don't really care which fandom area is where, i sit where I want but mainly docks/bakery
-
-- (GitHub) i dont always have a connection to the few people i follow. i just follow people back when i get around to it
     
 <p align="Center"> interests
 
@@ -22,3 +18,5 @@
 
 - music list:
  -  and one | kmfdm | mystery skulls | she wants revenge | carseat headrest | linkin park | limp bizkit | stone temple pilots | chevelle | alice in chains | guns n roses | megadeth/metallica | miss construction | caustic | nirvana | pixies | massive attack | portishead | jeff buckley | radiohead | nickelback | ghost
+n others too 
+
